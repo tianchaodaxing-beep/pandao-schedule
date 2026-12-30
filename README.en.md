@@ -2,7 +2,7 @@
 
 [Simplified Chinese](README.md) · English
 
-Schedule task dates and identify critical tasks using working days and predecessors.
+Enter working days and predecessors to get dated schedules, the critical path and overdue risk.
 
 Runs locally in your browser. No account or paid API is required. Demo data is fictional.
 
@@ -12,9 +12,10 @@ Runs locally in your browser. No account or paid API is required. Demo data is f
 
 Download and extract the ZIP, then open `index.html`. On Windows you can double-click `Start-tool.cmd`. Keep the entire extracted folder together. Click **English** in the header; use the same button to return to Chinese. Language selection preserves current inputs. Use `?lang=en` for a direct English page.
 
-1. Set the project start, weekend treatment and additional days off.
-2. Enter task ID, name, working days and predecessor IDs separated by commas.
-3. Generate the schedule, review critical tasks, slack and finish dates, then export.
+1. Set the project start, an optional target finish date, weekend treatment and additional days off.
+2. Enter task ID, name, working days and predecessor IDs; separate several IDs with a comma, semicolon, ideographic comma or space.
+3. The schedule recalculates as you type. Review the critical path, slack, overdue risk and finish date.
+4. Try the three presets in the header, use Undo for the last step, copy the schedule brief into your project chat, or print an A4 schedule.
 
 ## Files and data
 
@@ -30,7 +31,7 @@ Supports up to 200 tasks and 1–365 working days per task. Tasks start after al
 
 Run `npm test` with Node.js 20 or later. Using the page requires no Node.js installation or runtime dependency.
 
-Version 1.0.5 fixes year-end date handling.
+Version 1.1.0 adds target finish comparison, the ordered critical path, overdue risk highlighting, three presets, one-step undo, live recalculation, a copyable schedule brief and A4 printing. Version 1.0.5 fixed year-end date handling.
 
 Starting with version 1.0.5, the tool is free for personal and non-commercial use. Commercial use requires a separate written license. Contact [tianchaodaxing@gmail.com](mailto:tianchaodaxing@gmail.com).
 

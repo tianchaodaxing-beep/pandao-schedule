@@ -1,3 +1,15 @@
+# 1.1.0
+
+## 简体中文
+
+修复前置任务列不认分号、顿号和空格的问题；新增目标完成日期比较、关键路径链条、逾期风险高亮、三套预设、一步撤销、实时重算、排期摘要复制和 A4 打印；界面改为明净白瓷旗舰版式。
+
+## English
+
+Predecessor columns now accept semicolons, ideographic commas and spaces. Added target finish comparison, the ordered critical path, overdue risk highlighting, three presets, one-step undo, live recalculation, a copyable schedule brief and A4 printing. The interface uses the light porcelain flagship layout.
+
+Project: Project schedule planner.
+
 # 1.0.5
 
 Version 1.0.5 fixes year-end date handling. The project start date now defaults to today.
